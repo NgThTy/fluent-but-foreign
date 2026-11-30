@@ -1,0 +1,5 @@
+version,effective_from,n_items_reevaluated,summary
+v1,2026-04-28T00:00:00.000Z,115,"Initial ontology; major ambiguities identified in the primary knowledge pivot, particularly between CS-E and CS-H, and in the CS vs. CA boundary."
+v2,2026-05-11T00:00:00.000Z,228,"Introduced the quick test (WHO/WHAT/WHERE vs. WHEN/WHY/HOW), clarified surface-level entity vs. contextual knowledge, and refined CS-E vs. CA boundaries for legal domains."
+v3,2026-05-27T00:00:00.000Z,43,"Implemented and further refined the disambiguation rules, introducing finer CS-E/CS-H boundaries for geography, economy, history, literature, and sociology, and clarifying when such cases should be CA."
+v4,2026-06-08T00:00:00.000Z,74,"No major structural update; validated the quick test and contextual-noise reduction rules, with remaining conflicts mainly at CS-E/CS-H and CS/CA boundaries."

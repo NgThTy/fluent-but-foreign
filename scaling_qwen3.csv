@@ -1,0 +1,7 @@
+model,params_b,active_params_b,architecture,variant,protocol,overall_acc,acc_ca,acc_cs_pooled,delta_cs,acc_cs_l,acc_cs_e,acc_cs_p,acc_cs_h,acc_nat,acc_tra,delta_to,parse_rate
+Qwen3-0.6B-Base,0.6,0.6,dense,base,option,35.60,38.73,32.89,5.84,35.29,28.68,50.00,41.09,46.85,27.26,19.59,100.00
+Qwen3-1.7B-Base,1.7,1.7,dense,base,option,47.85,55.42,41.32,14.11,47.06,35.95,62.50,51.60,61.56,37.69,23.87,100.00
+Qwen3-4B-Base,4,4,dense,base,option,61.33,71.42,52.61,18.81,58.82,43.94,100.00,69.28,77.25,49.52,27.73,100.00
+Qwen3-8B-Base,8,8,dense,base,option,65.41,74.99,57.14,17.84,70.59,48.98,100.00,72.34,81.78,53.28,28.50,100.00
+Qwen3-14B-Base,14,14,dense,base,option,69.96,80.88,60.52,20.36,74.51,50.69,87.50,79.26,87.71,56.79,30.91,100.00
+Qwen3-30B-A3B-Base,30,3,moe,base,option,72.83,83.06,63.99,19.07,72.55,55.01,100.00,81.25,88.25,61.39,26.86,100.00
